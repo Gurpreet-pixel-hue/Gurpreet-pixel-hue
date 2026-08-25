@@ -2,11 +2,11 @@
 
   <!-- Dynamic Typing Header Banner -->
   <a href="https://github.com/Gurpreet-pixel-hue">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&height=70&lines=Hi+there%2C+I'm+Gurpreet+Singh+Sandhu+%F0%9F%91%8B;Full-Stack+%26+Systems+Engineer;Building+Autonomous+AI+Agents+%26+RAG+Pipelines;Crafting+High-Performance+Software+from+Mumbai%2C+IN" alt="Typing SVG Banner" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&height=70&lines=Hi+there%2C+I'm+Gurpreet+Singh+Sandhu+%F0%9F%91%8B;Full-Stack+%26+Systems+Engineer;Building+Autonomous+AI+Agents+%26+RAG+Pipelines;Interactive+3D+Web+%26+Three.js+Developer;Crafting+High-Performance+Software+from+Mumbai%2C+IN" alt="Typing SVG Banner" />
   </a>
 
   <p align="center">
-    <strong>Full-Stack Developer</strong> • <strong>AI Agent & RAG Architect</strong> • <strong>Systems & Algorithms Enthusiast</strong>
+    <strong>Full-Stack Developer</strong> • <strong>AI Agent Architect</strong> • <strong>Three.js & 3D Web</strong> • <strong>Systems Enthusiast</strong>
   </p>
 
   <p align="center">
@@ -26,8 +26,8 @@
 Name: Gurpreet Singh Sandhu
 Role: Full-Stack & Systems Engineer
 Location: Mumbai, India (UTC +05:30)
-Core Focus: Autonomous AI Agents, RAG Architectures, Scalable Web Apps & Low-Level Systems
-Current Endeavors: Multi-Agent Triage Pipelines, High-Recall Hybrid Search & Systems Design
+Core Focus: Autonomous AI Agents, Interactive 3D Web (Three.js), RAG Architectures & Systems
+Current Endeavors: Multi-Agent Triage Pipelines, High-Recall Hybrid Search & WebGL Experiences
 ```
 
 ---
@@ -45,19 +45,21 @@ Current Endeavors: Multi-Agent Triage Pipelines, High-Recall Hybrid Search & Sys
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
+#### **3D Graphics, UI & Frameworks**
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
+![WebGL](https://img.shields.io/badge/WebGL-990000?style=for-the-badge&logo=webgl&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+
 #### **AI, RAG & Data Engineering**
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F61?style=for-the-badge&logo=databricks&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
 ![RAG Pipelines](https://img.shields.io/badge/RAG_&_Embeddings-4B32C3?style=for-the-badge&logo=openai&logoColor=white)
-
-#### **Frameworks, UI & Frontend**
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
 #### **DevOps, Cloud & Developer Tooling**
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
