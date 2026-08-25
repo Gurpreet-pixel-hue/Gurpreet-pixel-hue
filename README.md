@@ -14,6 +14,7 @@
     <a href="https://github.com/Gurpreet-pixel-hue"><img src="https://img.shields.io/badge/GitHub-Gurpreet--pixel--hue-161b22?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
     <a href="https://www.linkedin.com"><img src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
     <img src="https://img.shields.io/badge/Location-Mumbai%2C%20India%20📍-0d1117?style=flat-square" alt="Location" />
+    <img src="https://komarev.com/ghpvc/?username=Gurpreet-pixel-hue&label=Profile%20Views&color=58a6ff&style=flat-square" alt="Profile Views" />
   </p>
 
 </div>
@@ -97,15 +98,15 @@ Current Endeavors: Multi-Agent Triage Pipelines, High-Recall Hybrid Search & Web
 ### 📊 Telemetry & GitHub Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Gurpreet-pixel-hue&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff" alt="Gurpreet's GitHub Stats" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Gurpreet-pixel-hue&theme=tokyonight&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff" alt="GitHub Streak" width="48%" />
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=Gurpreet-pixel-hue&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff" alt="Gurpreet's GitHub Stats" width="49%" />
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Gurpreet-pixel-hue&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Top Languages" width="49%" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Gurpreet-pixel-hue&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Top Languages" width="48%" />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Gurpreet-pixel-hue&theme=github-compact&hide_border=true&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff" alt="Activity Graph" width="48%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Gurpreet-pixel-hue&theme=tokyonight" alt="Profile Details" width="49%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Gurpreet-pixel-hue&theme=tokyonight" alt="Repos Per Language" width="49%" />
 </div>
 
 ---
