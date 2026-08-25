@@ -27,7 +27,7 @@
 Name: Gurpreet Singh Sandhu
 Role: Full-Stack & Systems Engineer
 Location: Mumbai, India (UTC +05:30)
-Core Focus: Autonomous AI Agents, Interactive 3D Web (Three.js), RAG Architectures & Systems
+Core Focus: Autonomous AI Agents, Interactive 3D Web (Three.js/R3F), RAG Architectures & Systems
 Current Endeavors: Multi-Agent Triage Pipelines, High-Recall Hybrid Search & WebGL Experiences
 ```
 
@@ -48,9 +48,12 @@ Current Endeavors: Multi-Agent Triage Pipelines, High-Recall Hybrid Search & Web
 
 #### **3D Graphics, UI & Frameworks**
 ![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
+![React Three Fiber](https://img.shields.io/badge/R3F_&_Drei-000000?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Spline 3D](https://img.shields.io/badge/Spline_3D-FF5C8A?style=for-the-badge&logo=spline&logoColor=white)
 ![WebGL](https://img.shields.io/badge/WebGL-990000?style=for-the-badge&logo=webgl&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
@@ -58,6 +61,7 @@ Current Endeavors: Multi-Agent Triage Pipelines, High-Recall Hybrid Search & Web
 #### **AI, RAG & Data Engineering**
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F61?style=for-the-badge&logo=databricks&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma_ORM-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
 ![RAG Pipelines](https://img.shields.io/badge/RAG_&_Embeddings-4B32C3?style=for-the-badge&logo=openai&logoColor=white)
@@ -79,6 +83,8 @@ Current Endeavors: Multi-Agent Triage Pipelines, High-Recall Hybrid Search & Web
 | :--- | :--- | :--- | :--- |
 | 🛡️ **[RepoGuardian](https://github.com/richa866/RepoGuardiann)** | Agentic GitHub repository monitor & automated issue triage platform. Continuously tracks issues/PRs, runs project-aware RAG similarity searches, executes 6 independent diagnostic evidence tools, and synthesizes escalation reports with repo health telemetry. | `Python` `FastAPI` `ChromaDB` `RAG` `Next.js` `Docker` | Production |
 | 🏛️ **[PRGI Title Verification Engine](https://github.com/divvyesk/prgi-title-verify)** | Automated Press Title Verification System (SIH 2026 · PSS06). Cross-verifies newspaper/periodical compliance across **82,713+ registered titles in <2s** via a 5-stage hybrid retrieval engine (Trigram, BM25, Phonetic, Vector) with 36 statutory rule checks. | `Python` `FastAPI` `Indic NLP` `Hybrid Search` `TypeScript` | Live Demo |
+| 💎 **[RUBIX'26 Team Diamonds](https://github.com/codexllamma/RUBIX26_16_Team_Diamonds)** | Full-stack interactive hackathon application with integrated 3D spatial graphics, Spline runtime embeds, React Three Fiber scene controls, and custom micro-interactions. | `React Three Fiber` `Spline 3D` `Vite` `Node.js` `Radix UI` | Live |
+| ⚡ **[Hacks 3D Platform](https://github.com/codexllamma/hacks)** | Full-stack 3D interactive web platform featuring spring-animated 3D viewports, Drei canvas controllers, Prisma relational modeling, and responsive layout systems. | `Next.js` `React Three Fiber` `Drei` `Prisma` `TailwindCSS` | Active |
 | 🤖 **[OrbitDesk-agent](https://github.com/Gurpreet-pixel-hue/OrbitDesk-agent)** | Autonomous AI agent framework engineered for background desktop task automation, intelligent issue dispatch, and workflow orchestration. | `Python` `AI Agent` `Automation` | Active |
 
 ---
@@ -114,7 +120,7 @@ Current Endeavors: Multi-Agent Triage Pipelines, High-Recall Hybrid Search & Web
 ### 🤝 Let's Connect & Collaborate
 
 <p align="center">
-  Whether it's discussing autonomous agent architectures, RAG pipelines, open-source tooling, or low-level systems — feel free to reach out!
+  Whether it's discussing autonomous agent architectures, RAG pipelines, 3D Web/Three.js, or low-level systems — feel free to reach out!
 </p>
 
 <p align="center">
