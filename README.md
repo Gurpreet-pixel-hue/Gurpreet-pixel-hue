@@ -10,9 +10,8 @@
   </p>
 
   <p align="center">
-    <a href="mailto:contact@gurpreet.dev"><img src="https://img.shields.io/badge/Email-gurpreet--pixel--hue-1f6feb?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+    <a href="mailto:gs.sandhu1622@gmail.com"><img src="https://img.shields.io/badge/Email-gurpreet--pixel--hue-1f6feb?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
     <a href="https://github.com/Gurpreet-pixel-hue"><img src="https://img.shields.io/badge/GitHub-Gurpreet--pixel--hue-161b22?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
-    <a href="https://www.linkedin.com"><img src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
     <img src="https://img.shields.io/badge/Location-Mumbai%2C%20India%20📍-0d1117?style=flat-square" alt="Location" />
     <img src="https://komarev.com/ghpvc/?username=Gurpreet-pixel-hue&label=Profile%20Views&color=58a6ff&style=flat-square" alt="Profile Views" />
   </p>
@@ -28,7 +27,7 @@ Name: Gurpreet Singh Sandhu
 Role: Full-Stack & Systems Engineer
 Location: Mumbai, India (UTC +05:30)
 Core Focus: Autonomous AI Agents, Interactive 3D Web (Three.js/R3F), RAG Architectures & Systems
-Current Endeavors: Multi-Agent Triage Pipelines, High-Recall Hybrid Search & WebGL Experiences
+Current Endeavors: Smart India Hackathon 2026 (railway maintenance planning, civic-process mapping), Multi-Agent Pipelines, WebGL Experiences
 ```
 
 ---
@@ -77,6 +76,15 @@ Current Endeavors: Multi-Agent Triage Pipelines, High-Recall Hybrid Search & Web
 
 ---
 
+### 🏛️ Smart India Hackathon 2026 & Hackathon Builds
+
+| Project | Description | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| 🚆 **BlockPilot** (SIH 2026 · PS 26027) | Railway traffic and maintenance optimization platform for Indian Railways. A deterministic multi-agent blackboard pipeline plans possession windows across Civil, Electrical (OHE), S&T and Mechanical departments, with risk scoring, SHAP-style explanations and a human safety-review queue. I built the frontend: a Three.js digital-twin corridor, MapLibre GIS explorer, 24-hour Gantt planner and ECharts analytics. | `Next.js 15` `React 19` `Three.js` `FastAPI` `PostgreSQL` `MapLibre` `ECharts` | Private repo (team project) |
+| 🧭 **CivicWeave** (repo: DamnSon) | Municipal Bureaucracy Path Visualizer (Internal Hackathon 2026-27 · PSWB 02). Describe a civic task such as "register a cloud kitchen in Bandra" and get an interactive 3D/2D roadmap of every step, office, form, fee and timeline, with parallel steps, a source link per step, progress tracking and an admin verification dashboard. | `Next.js 16` `React Three Fiber` `React Flow` `Prisma` `Zustand` `Zod` `Vitest` `Playwright` | [Live demo](https://damn-son.vercel.app) |
+
+---
+
 ### 🏆 Flagship & Open-Source Highlights
 
 | Project | Description | Stack | Status |
@@ -85,7 +93,7 @@ Current Endeavors: Multi-Agent Triage Pipelines, High-Recall Hybrid Search & Web
 | 🏛️ **[PRGI Title Verification Engine](https://github.com/divvyesk/prgi-title-verify)** | Automated Press Title Verification System (SIH 2026 · PSS06). Cross-verifies newspaper/periodical compliance across **82,713+ registered titles in <2s** via a 5-stage hybrid retrieval engine (Trigram, BM25, Phonetic, Vector) with 36 statutory rule checks. | `Python` `FastAPI` `Indic NLP` `Hybrid Search` `TypeScript` | Live Demo |
 | 💎 **[RUBIX'26 Team Diamonds](https://github.com/codexllamma/RUBIX26_16_Team_Diamonds)** | Full-stack interactive hackathon application with integrated 3D spatial graphics, Spline runtime embeds, React Three Fiber scene controls, and custom micro-interactions. | `React Three Fiber` `Spline 3D` `Vite` `Node.js` `Radix UI` | Live |
 | ⚡ **[Hacks 3D Platform](https://github.com/codexllamma/hacks)** | Full-stack 3D interactive web platform featuring spring-animated 3D viewports, Drei canvas controllers, Prisma relational modeling, and responsive layout systems. | `Next.js` `React Three Fiber` `Drei` `Prisma` `TailwindCSS` | Active |
-| 🤖 **[OrbitDesk-agent](https://github.com/Gurpreet-pixel-hue/OrbitDesk-agent)** | Autonomous AI agent framework engineered for background desktop task automation, intelligent issue dispatch, and workflow orchestration. | `Python` `AI Agent` `Automation` | Active |
+| 🤖 **[OrbitDesk-agent](https://github.com/Gurpreet-pixel-hue/OrbitDesk-agent)** | Local-first support agent network built with LangGraph, a local Qwen2.5 model and sentence-transformer retrieval, with no external API calls. Built for the Tantrabodh AI internship assignment. | `Python` `LangGraph` `Hugging Face` `RAG` | Active |
 
 ---
 
@@ -93,6 +101,7 @@ Current Endeavors: Multi-Agent Triage Pipelines, High-Recall Hybrid Search & Web
 
 | Project | Description | Stack | Status |
 | :--- | :--- | :--- | :--- |
+| 📄 **[PDF Page Studio](https://github.com/Gurpreet-pixel-hue/pdf-page-studio)** | Privacy-first, client-side tool to reorder, number and merge images and multi-page PDFs into a single document. Nothing leaves the browser. | `JavaScript` `PDF` `Client-side` | [Live](https://gurpreet-pixel-hue.github.io/pdf-page-studio/) |
 | 📊 **[Algorithm-Visualizer](https://github.com/Gurpreet-pixel-hue/Algorithm-Visualizer)** | Interactive visual workbench for sorting, pathfinding, and graph data structures with step-by-step telemetry. | `JavaScript` `HTML5 Canvas` `Algorithms` | Live |
 | 📈 **[SaaS-Admin-Dashboard](https://github.com/Gurpreet-pixel-hue/SaaS-Admin-Dashboard)** | Production-ready admin analytics interface with modular KPI widgets, responsive data tables, and dynamic filtering. | `JavaScript` `HTML5 / CSS3` `UI/UX` | Live |
 | 🔄 **[Drag-And-Drop-Kanban-Board](https://github.com/Gurpreet-pixel-hue/Drag-And-Drop-Kanban-Board)** | Smooth, state-driven drag-and-drop task management board engineered for agile sprint management. | `JavaScript` `DOM API` `CSS3` | Live |
@@ -127,7 +136,7 @@ Current Endeavors: Multi-Agent Triage Pipelines, High-Recall Hybrid Search & Web
   <a href="https://github.com/Gurpreet-pixel-hue">
     <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <a href="mailto:contact@gurpreet.dev">
+  <a href="mailto:gs.sandhu1622@gmail.com">
     <img src="https://img.shields.io/badge/Get_In_Touch-Email_Me-1f6feb?style=for-the-badge&logo=minutemailer&logoColor=white" alt="Email Me" />
   </a>
 </p>
