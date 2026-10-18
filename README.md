@@ -105,7 +105,7 @@ Current Endeavors: Smart India Hackathon 2026 (railway maintenance planning, civ
 | 📊 **[Algorithm-Visualizer](https://github.com/Gurpreet-pixel-hue/Algorithm-Visualizer)** | Interactive visual workbench for sorting, pathfinding, and graph data structures with step-by-step telemetry. | `JavaScript` `HTML5 Canvas` `Algorithms` | Live |
 | 📈 **[SaaS-Admin-Dashboard](https://github.com/Gurpreet-pixel-hue/SaaS-Admin-Dashboard)** | Production-ready admin analytics interface with modular KPI widgets, responsive data tables, and dynamic filtering. | `JavaScript` `HTML5 / CSS3` `UI/UX` | Live |
 | 🔄 **[Drag-And-Drop-Kanban-Board](https://github.com/Gurpreet-pixel-hue/Drag-And-Drop-Kanban-Board)** | Smooth, state-driven drag-and-drop task management board engineered for agile sprint management. | `JavaScript` `DOM API` `CSS3` | Live |
-| 🌱 **[Consuetudo](https://github.com/Gurpreet-pixel-hue/Consuetudo)** | Behavioral habit tracker designed around daily streaks, productivity analytics, and habit reinforcement mechanics. | `JavaScript` `Web Storage` `UI` | Live |
+| 🪑 **[Consuetudo](https://github.com/Gurpreet-pixel-hue/Consuetudo)** | Zenith Configurator: real-time 3D product configurator with per-part colour swapping, an explode view and procedurally generated geometry, no external model files. | `React Three Fiber` `Three.js` `JavaScript` | Live |
 | 💻 **[OS Explorations](https://github.com/Gurpreet-pixel-hue/OS)** | Low-level systems implementation exploring CPU scheduling, process synchronization, memory paging, and OS primitives. | `C` `Linux` `Systems` | Archive |
 
 ---
