@@ -76,6 +76,14 @@ Current Endeavors: Smart India Hackathon 2026 (railway maintenance planning, civ
 
 ---
 
+### 🌍 Open-Source Contributions
+
+| Project | Contribution | Area | Status |
+| :--- | :--- | :--- | :--- |
+| 🧪 **[MTEB](https://github.com/embeddings-benchmark/mteb)** | Fixed a silent bug where the benchmark ran `gte-Qwen2-1.5B-instruct` with causal instead of bidirectional attention. nDCG@10 on NanoQuoraRetrieval rose from 0.957 to 0.971. | `Python` `Transformers` `Embeddings` | [Merged · #6513](https://github.com/embeddings-benchmark/mteb/pull/6513) |
+
+---
+
 ### 🏛️ Smart India Hackathon 2026 & Hackathon Builds
 
 | Project | Description | Stack | Links |
