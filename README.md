@@ -82,6 +82,7 @@ Current Endeavors: Smart India Hackathon 2026 (railway maintenance planning, civ
 | :--- | :--- | :--- | :--- |
 | 🧪 **[MTEB](https://github.com/embeddings-benchmark/mteb)** | Fixed a silent bug where the benchmark ran `gte-Qwen2-1.5B-instruct` with causal instead of bidirectional attention. nDCG@10 on NanoQuoraRetrieval rose from 0.957 to 0.971. | `Python` `Transformers` `Embeddings` | [Merged · #6513](https://github.com/embeddings-benchmark/mteb/pull/6513) |
 | 🧪 **[MTEB](https://github.com/embeddings-benchmark/mteb)** | Fixed `gte-Qwen2-7B-instruct` crashing on load with transformers 5 by moving it from custom model code to the built-in Qwen2 implementation. | `Python` `Transformers` `Embeddings` | [Merged · #6514](https://github.com/embeddings-benchmark/mteb/pull/6514) |
+| 🤗 **[gte-Qwen2-1.5B-instruct](https://huggingface.co/Alibaba-NLP/gte-Qwen2-1.5B-instruct)** (Alibaba-NLP) | Proposed a tokenizer fix: on transformers 5 the end-of-text token the model pools on is silently dropped, which changes its embeddings. | `Hugging Face` `Tokenizers` | [Under review · #39](https://huggingface.co/Alibaba-NLP/gte-Qwen2-1.5B-instruct/discussions/39) |
 
 ---
 
